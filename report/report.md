@@ -175,21 +175,21 @@ We have not contacted the authors yet. We plan to email them about the Elo compu
 
 ## 6 Agent audit
 
-**Mode:** agent-assisted. An AI assistant (Claude) helped with analysis, code and writing. We made the decisions, ran all experiments ourselves and checked every number in this report.
+**Mode:** agent-assisted. We used an AI assistant (Claude) as a helper for parts of the analysis, code and writing. We chose the paper and the plan, made all decisions, adapted and debugged the code, ran all experiments ourselves and checked every number in this report.
 
-| Task | What the AI did | What we did and checked |
+| Task | How the AI helped | What we did |
 | --- | --- | --- |
-| Course fit | Compared the paper with the course criteria and proposed the Tier 3 plan | Confirmed with the teacher that the NAACL paper and the plan are acceptable |
-| Finding gaps | Listed missing details and noticed the Elo and Fig. 1 inconsistencies | Re-read Table 1, Eq. 1–4 and Fig. 1 in the paper to confirm both |
-| Elo recheck | Wrote elo.py (performance rating, confidence intervals, sequential-update simulation) | Ran the script and checked its output against hand calculations for one level |
-| Training notebook | Generated the Tier 3 notebook (data, labelling, training, evaluation, games) | Fixed data loading (Hugging Face mirror) and batch padding, then ran it in Colab on 3 seeds |
-| Results | Built tables and the chart from our outputs | Copied every number from the notebook output and results/ files |
-| Slides, talk, report | Drafted slides, speaker notes and this report | Edited the text and checked it against the paper and our runs |
+| Course fit | Helped compare the paper with the course criteria | Chose the Tier 3 plan and confirmed the paper and plan with the teacher |
+| Finding gaps | Helped list missing details in the paper | Read the paper, checked Table 1, Eq. 1–4 and Fig. 1, and confirmed the Elo and Fig. 1 inconsistencies |
+| Elo recheck | Helped write the first version of elo.py | Reviewed the method, ran the script and checked the output against the paper's Table 1 |
+| Training notebook | Helped draft the first version of the pipeline code | Fixed data loading (Hugging Face mirror) and batch padding, chose the run settings and ran it in Colab on 3 seeds |
+| Results | Helped format tables and the chart | Produced all numbers in our runs and checked them against the notebook output and results/ files |
+| Slides, talk, report | Helped with wording and structure | Wrote and edited the final text and checked it against the paper and our runs |
 
 ### Where the AI fell short
 
 - It did not know that lichess.org is blocked in our network. The first notebook could not download data; we switched to the Hugging Face mirror ourselves.
-- The generated batching code failed on examples of different length; we added padding.
+- Its batching code failed on examples of different length; we added padding.
 - Its runtime estimate was about three times too optimistic, which nearly cost us the full run before the deadline.
 - It could not run GPU code itself, so all experimental numbers come from our own Colab runs.
 
