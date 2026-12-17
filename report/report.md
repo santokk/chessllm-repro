@@ -1,6 +1,6 @@
 # [Re] Complete Chess Games Enable LLM Become A Chess Master — Tier 3 reproduction
 
-Dec 7, 2026 · @Sanzhar Tokkozhin
+Sanzhar Tokkozhin, Alexander Uminsky · HSE, December 2026
 
 ## Reproducibility Summary
 
