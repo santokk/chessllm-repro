@@ -1,0 +1,10 @@
+python-chess>=1.10
+zstandard>=0.22
+transformers>=4.40
+torch>=2.2
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.66
+requests>=2.31
+pyarrow>=14
+# plus the Stockfish engine binary: macOS `brew install stockfish`, Ubuntu/Colab `apt install stockfish`
