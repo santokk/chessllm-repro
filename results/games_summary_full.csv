@@ -1,0 +1,5 @@
+player,games,W,L,D,score,perf_elo,ci_low,ci_high,avg_tries,fallback_moves
+random legal move,10,0,10,0,0.0,195,195,195,1.0,0
+GPT-2 SFT seed 0,20,0,19,1,0.025,759,195,1000,3.72,79
+GPT-2 SFT seed 1,20,0,20,0,0.0,195,195,195,4.05,100
+GPT-2 SFT seed 2,20,0,20,0,0.0,195,195,195,3.34,65

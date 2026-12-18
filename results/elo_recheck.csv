@@ -1,0 +1,4 @@
+skill,score,perf_elo,ci_low,ci_high,paper_elo,expected_score_if_paper_elo
+0,0.66,1510,1442,1588,1632,0.8
+1,0.595,1572,1504,1645,1753,0.81
+2,0.305,1502,1420,1571,1788,0.69
